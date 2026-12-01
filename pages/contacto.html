@@ -5,19 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ventalamp - Contacto</title>
     <link rel="icon" href="../assets/logos/iconopage.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="../style/style.css">
 </head>
 <body>
     <header class="header">
-        <a href="../index.html"><img src="../assets/logos/ventalamp logo.png" alt="Logo Ventalamp" class="inicio"></a>
-        <nav class="navbar">
-            <ul>
-                <li><a href="../index.html">Inicio</a></li>
-                <li><a href="./sobremi.html">Nosotros</a></li>
-                <li><a href="./proyecto.html">Proyecto</a></li>
-                <li><a href="./faq.html">FAQ</a></li>
-                <li><a href="./contacto.html" aria-current="page">Contacto</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-md" aria-label="Navegacion principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="../index.html"><img src="../assets/logos/ventalamp-logo.png" alt="Logo Ventalamp" class="inicio"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu de navegacion">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-md-end" id="menuPrincipal">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./sobremi.html">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./proyecto.html">Proyecto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./faq.html">faq</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./contacto.html" aria-current="page">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
@@ -63,5 +71,6 @@
             <li><a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer"><img src="../assets/logos/whatsapp.png" alt="Ventalamp en WhatsApp" class="rrss"></a></li>
         </ul>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>

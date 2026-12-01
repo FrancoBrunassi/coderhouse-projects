@@ -5,30 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ventalamp | Lamparas y decoracion impresas en 3D</title>
     <link rel="icon" href="./assets/logos/iconopage.png" type="image/png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="./style/style.css">
 </head>
 <body>
     <header class="header">
-        <a href="./index.html"><img src="./assets/logos/ventalamp logo.png" alt="Logo Ventalamp" class="inicio"></a>
-        <nav class="navbar">
-            <ul>
-                <li><a href="./index.html" aria-current="page">Inicio</a></li>
-                <li><a href="./page/sobremi.html">Nosotros</a></li>
-                <li><a href="./page/proyecto.html">Proyecto</a></li>
-                <li><a href="./page/faq.html">FAQ</a></li>
-                <li><a href="./page/contacto.html">Contacto</a></li>
-            </ul>
+        <nav class="navbar navbar-expand-md" aria-label="Navegacion principal">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="./index.html"><img src="./assets/logos/ventalamp-logo.png" alt="Logo Ventalamp" class="inicio"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menu de navegacion">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-md-end" id="menuPrincipal">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="./index.html" aria-current="page">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./pages/sobremi.html">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./pages/proyecto.html">Proyecto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./pages/faq.html">faq</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./pages/contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
         </nav>
     </header>
 
-    <main class="home">
-        <section>
+    <main class="home layout-index">
+        <section class="sec-hero">
             <h1>Lamparas y accesorios decorativos impresos en 3D</h1>
             <p>Diseñamos y fabricamos piezas de iluminacion exclusivas, con formas que la manufactura tradicional no permite. Luz calida, diseño propio y acabados cuidados para cada ambiente de tu hogar.</p>
-            <a class="btn" href="./page/contacto.html">Solicitar cotizacion</a>
+            <a class="btn" href="./pages/contacto.html">Solicitar cotizacion</a>
         </section>
 
-        <section>
+        <section class="sec-quienes">
             <h2>Diseño propio, fabricacion a pedido</h2>
             <article>
                 <h3>¿Quienes somos?</h3>
@@ -36,7 +44,7 @@
             </article>
         </section>
 
-        <section>
+        <section class="sec-servicios">
             <h2>Nuestros servicios</h2>
             <ul>
                 <li>Lamparas de mesa, de pie y colgantes impresas en 3D</li>
@@ -46,39 +54,108 @@
             </ul>
         </section>
 
-        <section class="grid-text">
-            <h2 class="h-destacadas">Destacados del mes</h2>
+        <section class="sec-galeria">
+            <h2>Galeria</h2>
+            <div id="carruselGaleria" class="carousel slide" data-bs-ride="carousel" aria-label="Galeria de productos Ventalamp">
+                <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carruselGaleria" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Imagen 1"></button>
+                        <button type="button" data-bs-target="#carruselGaleria" data-bs-slide-to="1" aria-label="Imagen 2"></button>
+                        <button type="button" data-bs-target="#carruselGaleria" data-bs-slide-to="2" aria-label="Imagen 3"></button>
+                        <button type="button" data-bs-target="#carruselGaleria" data-bs-slide-to="3" aria-label="Imagen 4"></button>
+                        <button type="button" data-bs-target="#carruselGaleria" data-bs-slide-to="4" aria-label="Imagen 5"></button>
+                        <button type="button" data-bs-target="#carruselGaleria" data-bs-slide-to="5" aria-label="Imagen 6"></button>
+                </div>
+                <div class="carousel-inner">
+                        <div class="carousel-item active" data-bs-interval="5000">
+                            <img src="./assets/nosotros/showroom.jpg" class="d-block w-100" alt="Showroom de Ventalamp con lamparas de diseño exhibidas en estanterias">
+                            <div class="carousel-caption">
+                                <h3>Nuestro showroom</h3>
+                                <p>La coleccion completa en distintos diseños, tamaños y acabados.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="5000">
+                            <img src="./assets/productos/lamp1.jpg" class="d-block w-100" alt="Lampara de mesa de diseño exclusivo">
+                            <div class="carousel-caption">
+                                <h3>Lampara de mesa</h3>
+                                <p>Luz calida para tu escritorio, mesa de luz o rincon de lectura.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="5000">
+                            <img src="./assets/productos/lampara2.jpg" class="d-block w-100" alt="Lampara decorativa de luz difusa">
+                            <div class="carousel-caption">
+                                <h3>Lampara decorativa</h3>
+                                <p>Lineas cuidadas y luz difusa para salas, comedores y espacios de trabajo.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="5000">
+                            <img src="./assets/productos/macetas1.jpg" class="d-block w-100" alt="Macetas decorativas de lineas limpias">
+                            <div class="carousel-caption">
+                                <h3>Macetas de diseño</h3>
+                                <p>Acabado uniforme para combinar con tus lamparas.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="5000">
+                            <img src="./assets/productos/decocactus.jpg" class="d-block w-100" alt="Decoracion de cactus impresa en 3D">
+                            <div class="carousel-caption">
+                                <h3>Cactus decorativo</h3>
+                                <p>Un objeto util para acomodar llaves y otras pertenencias.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="5000">
+                            <img src="./assets/proyecto/acabado.jpg" class="d-block w-100" alt="Lampara geometrica impresa en 3D encendida sobre un escritorio de madera">
+                            <div class="carousel-caption">
+                                <h3>Acabado final</h3>
+                                <p>Cada lampara se enciende y se controla antes de la entrega.</p>
+                            </div>
+                        </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carruselGaleria" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carruselGaleria" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
+            </div>
+        </section>
+
+        <section class="sec-destacados">
+            <h2>Destacados del mes</h2>
             <div class="cards">
                 <article class="card">
-                    <h3 class="h-producto 1">Lampara de mesa</h3>
-                    <figure class="img-prod1">
+                    <h3>Lampara de mesa</h3>
+                    <figure>
                         <img src="./assets/productos/lamp1.jpg" alt="Lampara destacada del mes 1" class="reff">
-                        <p class="p-prod1">Diseño exclusivo con acabado profesional y luz calida para tu escritorio, mesa de luz o rincon de lectura. Fabricacion a pedido.</p>
+                        <p>Diseño exclusivo con acabado profesional y luz calida para tu escritorio, mesa de luz o rincon de lectura. Fabricacion a pedido.</p>
                     </figure>
+                    <a href="./pages/contacto.html">Consultar este diseño</a>
+                </article>
+                <article class="card">
+                    <h3>Lampara decorativa</h3>
+                    <figure>
+                        <img src="./assets/productos/lampara2.jpg" alt="Lampara destacada del mes 2" class="reff">
+                        <p>Una pieza central para salas, comedores y espacios de trabajo: luz difusa, lineas cuidadas y personalizacion de color y tamaño.</p>
+                    </figure>
+                    <a href="./pages/contacto.html">Consultar este diseño</a>
+                </article>
+                <article class="card">
+                    <h3>Macetas de diseño</h3>
+                    <figure>
+                        <img src="./assets/productos/macetas1.jpg" alt="Macetas decorativas destacadas del mes" class="reff">
+                        <p>Macetas de lineas limpias y acabado uniforme, pensadas para combinar con tus lamparas y completar la decoracion de tu hogar.</p>
+                    </figure>
+                    <a href="./pages/contacto.html">Consultar este diseño</a>
+                </article>
+                <article class="card">
+                    <h3>Cactus decorativo</h3>
+                    <figure>
+                        <img src="./assets/productos/decocactus.jpg" alt="Decoracion de cactus" class="reff">
+                        <p>Decoracion de un cactus para acomodar llaves y otras pertenencias.</p>
+                    </figure>
+                    <a href="./pages/contacto.html">Consultar este diseño</a>
                 </article>
 
-                <article class="card">
-                    <h3 class="h-producto 2">Lampara decorativa</h3>
-                    <figure class="img-prod2">
-                        <img src="./assets/productos/lampara 2.jpg" alt="Lampara destacada del mes 2" class="reff" >
-                        <p class="p-prod2">Una pieza central para salas, comedores y espacios de trabajo: luz difusa, lineas cuidadas y personalizacion de color y tamaño.</p>
-                    </figure>
-                </article>
-
-                <article class="card">
-                    <h3 class="h-producto 3">Macetas de diseño</h3>
-                    <figure class="img-prod3">
-                        <img src="./assets/productos/macetas1.jpg" alt="Macetas decorativas destacadas del mes" class="reff" >
-                        <p class="p-prod3">Macetas de lineas limpias y acabado uniforme, pensadas para combinar con tus lamparas y completar la decoracion de tu hogar.</p>
-                    </figure>
-                </article>
-                <article class="card">
-                    <h3 class="h-producto 4">Cactus decorativo</h3>
-                    <figure class="img-prod4">
-                        <img src="./assets/productos/decocactus.jpg" alt="Decoracion de cactus" class="reff" >
-                        <p class="p-prod4">Decoracion de un catus para acomodar llaves y otras pertenencias</p>
-                    </figure>
-                </article>
             </div>
         </section>
     </main>
@@ -92,5 +169,6 @@
             <li><a href="https://whatsapp.com" target="_blank" rel="noopener noreferrer"><img src="./assets/logos/whatsapp.png" alt="Ventalamp en WhatsApp" class="rrss"></a></li>
         </ul>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
