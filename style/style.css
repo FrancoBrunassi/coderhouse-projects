@@ -749,6 +749,48 @@ footer a:active .rrss {
     gap: 1.5rem;
 }
 
+/* 18. FAC */
+
+.sec-beneficios {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+    border-radius: 12px;
+    background-color: var(--bg-sec);
+    border: 1px solid rgba(var(--accent-rgb), 0.25);
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+.home.layout-faq {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "intro"
+        "acordeon"
+        "lateral"
+        "cta";
+}
+    
+.acordeon {
+    grid-area: acordeon;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-width: 0;
+}
+
+.home .acordeon section {
+    padding: 0;
+}
+
+.sec-beneficios { grid-area: lateral; }
+.sec-cta        { grid-area: cta; }
+
+.home .sec-beneficios {
+    padding: 1.5rem;
+}
+
+
 /*18. TABLET */
 @media (min-width: 768px) {
     .home {
@@ -847,5 +889,23 @@ footer a:active .rrss {
 
     .medios {
         align-self: start;
+    }
+
+        .home.layout-faq {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "intro    intro    intro"
+            "acordeon acordeon lateral"
+            "cta      cta      cta";
+    }
+
+    .sec-beneficios {
+        align-self: start;
+    }
+
+    .home .sec-cta {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
     }
 }

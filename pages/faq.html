@@ -21,7 +21,7 @@
                         <li class="nav-item"><a class="nav-link" href="../index.html">Inicio</a></li>
                         <li class="nav-item"><a class="nav-link" href="./sobremi.html">Nosotros</a></li>
                         <li class="nav-item"><a class="nav-link" href="./proyecto.html">Proyecto</a></li>
-                        <li class="nav-item"><a class="nav-link" href="./faq.html" aria-current="page">faq</a></li>
+                        <li class="nav-item"><a class="nav-link" href="./faq.html" aria-current="page">Dudas</a></li>
                         <li class="nav-item"><a class="nav-link" href="./contacto.html">Contacto</a></li>
                     </ul>
                 </div>
@@ -81,7 +81,7 @@
             </div>
         </section>
 
-        <section>
+        <section class="sec-beneficios">
             <h2>Beneficios clave</h2>
             <ul>
                 <li>Mejora la estetica de cada ambiente</li>
@@ -89,15 +89,43 @@
                 <li>Aporta calidez y bienestar en el hogar</li>
             </ul>
         </section>
-
         <section>
-            <h2>Soporte y posventa</h2>
-            <figure>
-                <img src="../assets/facimagen.jpg" alt="Personal de soporte tecnico asistiendo a un cliente con una lampara" class="reff">
-                <figcaption>Acompañamiento personalizado antes y despues de tu compra.</figcaption>
-            </figure>
-            <button type="button" class="btn" data-bs-toggle="modal" data-bs-target="#modalPedido">Como hacer un pedido</button>
+            <h2>Pedidos y envios</h2>
+            <div class="accordion" id="faqAcordeon">
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">¿Cuanto demora un pedido?</button>
+                    </h3>
+                    <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAcordeon">
+                        <div class="accordion-body">
+                            <p>El plazo depende del tamaño y la complejidad de la pieza. Te informamos la fecha estimada de entrega al confirmar tu pedido.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">¿Hacen envios a todo el pais?</button>
+                    </h3>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAcordeon">
+                        <div class="accordion-body">
+                            <p>Si. Hacemos envíos a todo el país.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h3 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">¿Que medios de pago aceptan?</button>
+                    </h3>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAcordeon">
+                        <div class="accordion-body">
+                            <p>Aceptamos pagos mediante tarjeta de credito o debito, transferencia bancaria y efectivo en puntos de venta autorizados.</p>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
         </section>
+
     </main>
 
     <div class="modal fade" id="modalPedido" tabindex="-1" aria-labelledby="modalPedidoTitulo" aria-hidden="true">
