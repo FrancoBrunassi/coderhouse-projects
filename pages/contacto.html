@@ -36,29 +36,52 @@
             <a class="btn" href="mailto:contacto@ventalamp.example">Escribir por correo</a>
         </section>
 
-        <section>
-            <h2>Informacion de contacto</h2>
-            <article>
-                <h3>Canales directos</h3>
-                <p>Escribenos por correo electronico o a traves de nuestras redes sociales oficiales. Respondemos todas las consultas en horario de atencion, lo antes posible.</p>
-            </article>
+        <section class="formulario">
+            <h2>Envianos tu consulta</h2>
+            <form action="mailto:contacto@ventalamp.example" method="post" enctype="text/plain">
+                <label class="form-label-1" for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label class="form-label-2" for="email">Correo electronico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label class="form-label-3" for="Motivo">Motivo</label>
+                    <select id="Motivo" name="Motivo" required>
+                        <option value="">Selecciona un motivo</option>
+                        <option value="Consulta">Consulta</option>
+                        <option value="Solicitud de cotizacion">Solicitud de cotizacion</option>
+                        <option value="Sugerencia">Sugerencia</option>
+                    </select>   
+
+                <label class="form-label-mensaje" for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button class="btn-contacto" type="submit">Enviar</button>
+            </form>
         </section>
 
-        <section>
+        <div class="pasos">
+            <h2>Como pedir tu cotizacion</h2>
+            <section class="paso-1">
+                <h3>Cuentanos tu idea</h3>
+                <p>Medidas, estilos y ambiente donde ira la pieza</p>
+            </section>
+            <section class="paso-2">
+                <h3>Recibes tu propuesta</h3>
+                <p>Con un presupuesto y tiempo estimado de entrega</p>
+            </section>
+            <section class="paso-3">
+                <h3>Aprueba y fabricamos</h3>
+                <p>imprimimos tu diseño y fabricamos tu pieza a medida</p>
+            </section>
+        </div>
+        <section class="medios">
             <h2>Medios de comunicacion</h2>
             <ul>
                 <li>Correo electronico: contacto@ventalamp.example</li>
                 <li>Horario de atencion: lunes a viernes de 9:00 AM a 6:00 PM</li>
                 <li>Ubicacion: atencion online para cualquier destino</li>
             </ul>
-        </section>
-
-        <section>
-            <h2>Atencion al cliente</h2>
-            <figure>
-                <img src="../assets/contacto.jpg" alt="Telefono movil y libreta de notas sobre un escritorio de madera listo para recibir mensajes" class="reff">
-                <figcaption>Canales abiertos para consultas, cotizaciones y pedidos personalizados.</figcaption>
-            </figure>
         </section>
     </main>
 
