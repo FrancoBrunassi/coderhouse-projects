@@ -4,7 +4,9 @@ Sitio web de **Ventalamp**, un estudio de diseño y fabricación digital de lám
 
 ## Sitio publicado
 
-🔗 https://https://github.com/FrancoBrunassi/coderhouse-projects
+🔗 https://francobrunassi.github.io/coderhouse-projects/
+
+📁 Repositorio: https://github.com/FrancoBrunassi/coderhouse-projects
 
 ## Páginas
 
