@@ -1,0 +1,27 @@
+// IMAGENES
+
+@use "../utilities/variables" as v;
+
+.inicio {
+  width: 12rem;
+  max-width: 100%;
+  height: auto;
+}
+
+.rrss {
+  width: 2rem;
+  height: auto;
+}
+
+.reff {
+  width: 100%;
+  max-width: 20rem;
+  height: auto;
+}
+
+.grid-text .reff {
+  max-width: 100%;
+  aspect-ratio: 700 / 380;
+  object-fit: cover;
+  border-radius: v.$radius-md;
+}
