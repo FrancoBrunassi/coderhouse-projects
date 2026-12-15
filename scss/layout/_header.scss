@@ -1,0 +1,26 @@
+// HEADER
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+// Ajustes sobre los componentes de Bootstrap dentro del header
+.header .navbar {
+  width: 100%;
+  padding: 0;
+
+  .container-fluid {
+    padding: 0;
+  }
+}
+
+.header .navbar-brand {
+  padding: 0;
+  margin: 0;
+}
+
+.header {
+  @include m.flex($ai: center, $jc: space-between, $g: v.$gap-fixed);
+  flex-wrap: wrap;
+  background-color: v.$bg-sec;
+  padding: 1rem 2rem;
+}

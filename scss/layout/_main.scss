@@ -1,0 +1,31 @@
+// MAIN - contenedor principal 
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.home {
+  @include m.flex(column, $g: v.$gap-lg);
+  padding: 1rem;
+  width: 100%;
+  max-width: 75rem;
+  margin: 2rem auto;
+
+  section {
+    @include m.flex(column, $g: v.$gap-md);
+    padding: v.$gap-fixed;
+    min-width: 0;
+  }
+
+  article {
+    @include m.flex(column, $g: v.$gap-md);
+  }
+
+  ul {
+    padding-left: 1rem;
+  }
+
+  @include m.tablet {
+    padding: 2rem;
+    gap: v.$gap-xl;
+  }
+}

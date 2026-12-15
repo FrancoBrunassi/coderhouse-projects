@@ -1,0 +1,181 @@
+// GRIDS - maquetacion de cada pagina (mobile-first con grid-template-areas)
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.home {
+  // Inicio
+  &.layout-index {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "hero"
+      "quienes"
+      "servicios"
+      "galeria"
+      "destacados";
+
+    @include m.tablet {
+      grid-template-columns: 1fr 1fr;
+      grid-template-areas:
+        "hero hero"
+        "quienes servicios"
+        "galeria galeria"
+        "destacados destacados";
+    }
+
+    @include m.desktop {
+      grid-template-columns: 3fr 2fr;
+    }
+  }
+
+  // Nosotros
+  &.layout-nosotros {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "intro"
+      "tray"
+      "herr"
+      "define"
+      "proceso";
+
+    @include m.desktop {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-areas:
+        "intro   intro  intro"
+        "tray    herr   define"
+        "proceso proceso proceso";
+    }
+  }
+
+  // Contacto
+  &.layout-contacto {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "formulario"
+      "medios"
+      "pasos";
+
+    @include m.desktop {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-areas:
+        "intro      intro      intro"
+        "formulario formulario medios"
+        "pasos      pasos      pasos";
+    }
+  }
+
+  // Preguntas frecuentes 
+  &.layout-faq {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "intro"
+      "acordeon"
+      "lateral"
+      "cta";
+
+    @include m.desktop {
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-areas:
+        "intro    intro    intro"
+        "acordeon acordeon lateral"
+        "cta      cta      cta";
+    }
+  }
+
+  // Seccion de imagenes + texto 
+  .grid-text {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: v.$gap-md;
+    grid-template-areas:
+      "subdes"
+      "sub1" "img1" "p1"
+      "sub2" "img2" "p2"
+      "sub3" "img3" "p3"
+      "sub4" "img4" "p4";
+
+    @include m.tablet {
+      grid-template-columns: 1fr 1fr;
+      gap: v.$gap-lg;
+      grid-template-areas:
+        "subdes subdes"
+        "sub1   sub2"
+        "img1   img2"
+        "p1     p2"
+        "sub3   sub4"
+        "img3   img4"
+        "p3     p4";
+    }
+
+    @include m.desktop {
+      grid-template-columns: 3fr 2fr;
+      gap: v.$gap-lg 3rem;
+      align-items: center;
+      grid-template-areas:
+        "subdes subdes"
+        "img1   sub1"
+        "img1   p1"
+        "sub2   img2"
+        "p2     img2"
+        "sub3   img3"
+        "p3     img3"
+        "sub4   img4"
+        "p4     img4";
+    }
+  }
+
+  // Columna lateral y llamado a la accion de FAQ
+  .acordeon section {
+    padding: 0;
+  }
+
+  .sec-cta {
+    @include m.desktop {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+}
+
+.grid-text h3 {
+  padding-left: 0.75rem;
+  border-left: 4px solid v.$accent;
+Asignacion de areas
+@each $area in hero, quienes, servicios, galeria, destacados {
+  .sec-#{$area} {
+    grid-area: $area;
+  }
+}
+
+@each $area in intro, tray, herr, define, proceso {
+  .sec-#{$area} {
+    grid-area: $area;
+  }
+}
+
+.sec-beneficios { grid-area: lateral; }
+.sec-cta { grid-area: cta; }
+
+.acordeon {
+  @include m.flex(column, $g: v.$gap-lg);
+  grid-area: acordeon;
+  min-width: 0;
+}
+
+.formulario { grid-area: formulario; }
+.medios { grid-area: medios; }
+.pasos { grid-area: pasos; }
+
+.h-destacadas { grid-area: subdes; }
+
+@for $i from 1 through 4 {
+  .h-producto#{$i} { grid-area: sub#{$i}; }
+  .img-prod#{$i} { grid-area: img#{$i}; }
+  .p-prod#{$i} { grid-area: p#{$i}; }
+}
+}

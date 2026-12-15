@@ -1,0 +1,32 @@
+// FOOTER
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+footer {
+  @include m.flex($ai: center, $jc: space-between, $g: v.$gap-fixed);
+  flex-wrap: wrap;
+  background-color: v.$bg-sec;
+  padding: 1rem 2rem;
+
+  ul {
+    @include m.flex($ai: center, $g: v.$gap-fixed);
+    list-style: none;
+  }
+
+  .rrss {
+    transition: transform v.$t-icon, opacity v.$t-icon;
+  }
+
+  a {
+    &:hover .rrss,
+    &:focus-visible .rrss {
+      transform: scale(1.2) translateY(-2px);
+      opacity: 0.85;
+    }
+
+    &:active .rrss {
+      transform: scale(0.92);
+    }
+  }
+}
