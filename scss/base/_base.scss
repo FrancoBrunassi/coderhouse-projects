@@ -1,0 +1,43 @@
+// BASE - reset y estilos globales a etiquetas
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: v.$bg-ppal;
+}
+
+// Anula los margenes/paddings de Bootstrap
+h1, h2, h3, h4, h5, h6, p, ul, ol, figure {
+  margin: 0;
+}
+
+ul, ol {
+  padding: 0;
+}
+
+figure {
+  @include m.flex(column, $g: v.$gap-md);
+}
+
+a {
+  color: v.$accent-hover;
+  text-decoration: none;
+  transition: color v.$t-base, background-color v.$t-base, transform v.$t-fast, opacity v.$t-base;
+
+  &:hover {
+    color: v.$accent-hover;
+  }
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid v.$accent-hover;
+  outline-offset: 3px;
+}

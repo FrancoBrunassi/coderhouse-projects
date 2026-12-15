@@ -1,0 +1,46 @@
+// MIXINS Y FUNCIONES
+
+@use "sass:string";
+@use "variables" as v;
+
+// Contenedor flex configurable 
+@mixin flex($fd: null, $ai: null, $jc: null, $g: null) {
+  display: flex;
+  flex-direction: $fd;
+  align-items: $ai;
+  justify-content: $jc;
+  gap: $g;
+}
+
+// Media queries mobile-first
+@mixin tablet {
+  @media (min-width: v.$bp-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: v.$bp-desktop) {
+    @content;
+  }
+}
+
+// Superficie violeta con borde suave (cards, paneles, carrusel)
+@mixin surface {
+  background-color: v.$bg-sec;
+  border: 1px solid v.$accent-25;
+  border-radius: v.$radius-md;
+}
+
+// Efectos de los botones
+@mixin lift {
+  transform: translateY(-2px);
+  box-shadow: v.$shadow-btn;
+}
+
+@mixin press {
+  transform: translateY(0) scale(0.97);
+  box-shadow: none;
+}
+
+
