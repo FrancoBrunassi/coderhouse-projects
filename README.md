@@ -19,7 +19,8 @@ Sitio web de **Ventalamp**, un estudio de diseño y fabricación digital de lám
 ## Tecnologías
 
 - HTML5
-- CSS3 (Grid, Flexbox, variables CSS, media queries)
+- SCSS (partials, variables, mixins, nesting y `&`), compilado a CSS con Dart Sass
+- CSS3 (Grid, Flexbox, media queries mobile-first)
 - Bootstrap 5.3 (navbar, carousel, accordion y modal, vía CDN)
 
 ## Estructura
@@ -27,11 +28,28 @@ Sitio web de **Ventalamp**, un estudio de diseño y fabricación digital de lám
 ```
 ├── index.html
 ├── pages/
-├── style/
-│   └── style.css
 ├── assets/
+├── style/
+│   └── style.css          # resultado de la compilacion (no se edita a mano)
+├── scss/
+│   ├── main.scss          # unico punto de entrada (@use)
+│   ├── utilities/         # _variables.scss, _mixins.scss
+│   ├── base/              # _tipografia.scss, _base.scss
+│   ├── layout/            # _header, _nav, _footer, _main, _grids
+│   └── components/        # _buttons, _cards, _carousel, _accordion, _modal, _forms, _panels, _images
+├── package.json
 └── README.md
 ```
+
+## Como compilar los estilos
+
+```bash
+npm install          # instala Sass (una sola vez)
+npm run build        # compila scss/main.scss -> style/style.css
+npm run sass         # modo watch: recompila al guardar
+```
+
+> `style/style.css` se genera automaticamente: cualquier cambio de estilo se hace en `scss/`.
 
 ## Autor
 
