@@ -1,0 +1,39 @@
+// TIPOGRAFIA
+
+@use "../utilities/variables" as v;
+
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: v.$font-ppal;
+  color: v.$text;
+}
+
+h1 {
+  font-weight: 700;
+  font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+  line-height: 1.15;
+}
+
+h2 {
+  font-weight: 500;
+  font-size: clamp(1.75rem, 1.4rem + 1.5vw, 2.5rem);
+  line-height: 1.2;
+}
+
+h3 {
+  font-weight: 600;
+  font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+  line-height: 1.2;
+}
+
+p, ul, ol, figcaption {
+  font-family: v.$font-sec;
+  color: v.$accent;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+p {
+  line-height: 1.6;
+}
