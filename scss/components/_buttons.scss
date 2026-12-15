@@ -1,0 +1,77 @@
+// BOTONES
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+// Boton de llamada a la accion
+.btn {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: v.$accent;
+  color: v.$bg-ppal;
+  font-family: v.$font-sec;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: v.$radius-sm;
+  cursor: pointer;
+  transition: color v.$t-base, background-color v.$t-base, border-color v.$t-base, transform v.$t-fast, box-shadow v.$t-base;
+
+  &:hover,
+  &:focus-visible {
+    background-color: v.$text;
+    color: v.$bg-ppal;
+  }
+
+  &:hover {
+    @include m.lift;
+  }
+
+  &:not(.btn-check):active {
+    background-color: v.$text;
+    color: v.$bg-ppal;
+    @include m.press;
+  }
+
+  // Variante secundaria 
+  &.btn-secundario {
+    background-color: transparent;
+    color: v.$accent;
+    border: 1px solid v.$accent;
+
+    &:hover,
+    &:focus-visible {
+      background-color: v.$accent;
+      color: v.$bg-ppal;
+    }
+
+    &:not(.btn-check):active {
+      background-color: v.$accent-hover;
+      color: v.$bg-ppal;
+    }
+  }
+}
+
+// Boton de envio del formulario
+.btn-contacto {
+  align-self: flex-start;
+  border: 0;
+  cursor: pointer;
+  background-color: v.$accent;
+  color: v.$bg-ppal;
+  font-family: v.$font-sec;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.75rem 1.5rem;
+  border-radius: v.$radius-sm;
+  transition: color v.$t-base, background-color v.$t-base, border-color v.$t-base, transform v.$t-fast, box-shadow v.$t-base;
+
+  &:hover {
+    background-color: v.$accent-hover;
+    @include m.lift;
+  }
+
+  &:active {
+    background-color: v.$text;
+    @include m.press;
+  }
+}

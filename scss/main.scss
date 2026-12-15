@@ -1,0 +1,26 @@
+// MAIN 
+
+// 1. Utilities (no generan CSS: variables y mixins)
+@use "utilities/variables";
+@use "utilities/mixins";
+
+// 2. Base (la fuente va primero porque @import debe abrir el archivo)
+@use "base/tipografia";
+@use "base/base";
+
+// 3. Layout
+@use "layout/main";
+@use "layout/grids";
+@use "layout/header";
+@use "layout/nav";
+@use "layout/footer";
+
+// 4. Components
+@use "components/images";
+@use "components/buttons";
+@use "components/cards";
+@use "components/carousel";
+@use "components/accordion";
+@use "components/modal";
+@use "components/forms";
+@use "components/panels";

@@ -1,0 +1,68 @@
+// FORMULARIO DE CONTACTO
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.formulario {
+  border-radius: v.$radius-md;
+  background-color: v.$bg-sec;
+  box-shadow: v.$shadow-form;
+
+  form {
+    @include m.flex(column, $g: v.$gap-md);
+  }
+
+  label {
+    font-family: v.$font-sec;
+    font-weight: 600;
+    color: v.$accent;
+  }
+
+  input,
+  textarea,
+  select {
+    background-color: v.$bg-ppal;
+    color: v.$accent;
+    border: 1px solid v.$accent-25;
+    border-radius: v.$radius-sm;
+    padding: 0.75rem 1rem;
+    font-family: v.$font-sec;
+    font-size: 1rem;
+    transition: border-color v.$t-base, box-shadow v.$t-base, background-color v.$t-base, color v.$t-base;
+
+    &:hover {
+      border-color: v.$accent-60;
+    }
+
+    &:focus-visible {
+      border-color: v.$accent;
+      box-shadow: v.$focus-ring;
+      outline: none;
+    }
+  }
+
+  textarea {
+    min-height: 8rem;
+    resize: vertical;
+  }
+
+  // Dentro del contenedor principal
+  .home & {
+    padding: v.$gap-md;
+    gap: v.$gap-lg;
+  }
+}
+
+.campos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$gap-md;
+
+  @include m.tablet {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.campo {
+  @include m.flex(column, $g: v.$gap-xs);
+}

@@ -1,0 +1,46 @@
+// MODAL (Bootstrap personalizado)
+
+@use "../utilities/variables" as v;
+
+.modal-content {
+  background-color: v.$bg-sec;
+  border: 1px solid v.$accent-40;
+  border-radius: v.$radius-md;
+}
+
+.modal-header,
+.modal-footer {
+  border-color: v.$accent-25;
+}
+
+.modal-title {
+  font-size: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+}
+
+.modal-body {
+  ol {
+    display: flex;
+    flex-direction: column;
+    gap: v.$gap-sm;
+    padding-left: 1.25rem;
+  }
+
+  p + ol {
+    margin-top: v.$gap-md;
+  }
+}
+
+.btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+  opacity: 0.7;
+  transition: opacity v.$t-base, transform v.$t-icon;
+
+  &:hover {
+    opacity: 1;
+    transform: rotate(90deg);
+  }
+
+  &:active {
+    transform: rotate(90deg) scale(0.9);
+  }
+}

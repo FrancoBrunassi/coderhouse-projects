@@ -1,0 +1,59 @@
+// PANELES INFORMATIVOS (pasos, medios de contacto, beneficios)
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+// Panel violeta con efecto hover
+@mixin panel {
+  @include m.surface;
+  @include m.flex(column, $g: v.$gap-sm);
+  padding: v.$gap-md;
+  transition: v.$transition-panel;
+
+  &:hover {
+    border-color: v.$accent;
+    background-color: v.$bg-sec-hover;
+  }
+}
+
+.pasos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$gap-md;
+  min-width: 0;
+
+  h2 {
+    grid-column: 1 / -1;
+  }
+
+  section {
+    @include panel;
+  }
+
+  @include m.tablet {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.medios {
+  @include panel;
+
+  @include m.desktop {
+    align-self: start;
+  }
+}
+
+.sec-beneficios {
+  @include m.surface;
+  @include m.flex(column, $g: v.$gap-md);
+  padding: v.$gap-md;
+  transition: v.$transition-panel;
+
+  .home & {
+    padding: v.$gap-lg;
+  }
+
+  @include m.desktop {
+    align-self: start;
+  }
+}

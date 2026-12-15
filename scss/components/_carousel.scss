@@ -1,0 +1,78 @@
+// CARRUSEL (Bootstrap personalizado)
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.carousel {
+  @include m.surface;
+  overflow: hidden;
+  transition: border-color v.$t-base, box-shadow v.$t-base;
+
+  &:hover,
+  &:focus-within {
+    border-color: v.$accent;
+    box-shadow: v.$shadow-card-hover;
+  }
+
+  .carousel-item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    max-height: 70vh;
+    object-fit: cover;
+
+    @include m.tablet {
+      aspect-ratio: 16 / 9;
+    }
+
+    @include m.desktop {
+      aspect-ratio: 21 / 9;
+    }
+  }
+
+  .carousel-caption {
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 2.5rem 3.5rem;
+    text-align: left;
+    background: linear-gradient(to top, rgba(v.$bg-ppal, 0.92), rgba(v.$bg-ppal, 0));
+
+    h3 {
+      color: v.$accent-hover;
+    }
+
+    p {
+      color: v.$text;
+    }
+  }
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  transition: opacity v.$t-base, background-color v.$t-base;
+
+  &:hover,
+  &:focus-visible {
+    opacity: 1;
+    background-color: v.$accent-22;
+  }
+
+  &:active {
+    background-color: v.$accent-40;
+  }
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: v.$accent;
+  height: 4px;
+  transition: opacity v.$t-base, transform v.$t-fast;
+
+  &:hover {
+    opacity: 1;
+    transform: scaleY(1.8);
+  }
+
+  &:active {
+    transform: scaleY(1.2);
+  }
+}

@@ -1,0 +1,63 @@
+// TARJETAS (destacados del mes)
+
+@use "../utilities/variables" as v;
+@use "../utilities/mixins" as m;
+
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+
+  .reff {
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: v.$radius-sm;
+  }
+
+  @include m.tablet {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include m.desktop {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.card {
+  @include m.surface;
+  @include m.flex(column, $g: v.$gap-sm);
+  padding: v.$gap-fixed;
+  transition: transform v.$t-base, box-shadow v.$t-base, border-color v.$t-base, background-color v.$t-base;
+
+  &:hover,
+  &:focus-within {
+    transform: translateY(-6px);
+    border-color: v.$accent;
+    background-color: v.$bg-sec-hover;
+    box-shadow: v.$shadow-card-hover;
+  }
+
+  &:active {
+    transform: translateY(-2px);
+    box-shadow: v.$shadow-card-active;
+  }
+
+  a {
+    font-family: v.$font-sec;
+    font-weight: 600;
+    color: v.$accent;
+    align-self: flex-start;
+    border-bottom: 2px solid transparent;
+
+    &:hover,
+    &:focus-visible {
+      color: v.$accent-hover;
+      border-bottom-color: v.$accent-hover;
+    }
+
+    &:active {
+      transform: scale(0.96);
+    }
+  }
+}
