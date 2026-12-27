@@ -22,6 +22,8 @@ Sitio web de **Ventalamp**, un estudio de diseño y fabricación digital de lám
 - SCSS (partials, variables, mixins, nesting y `&`), compilado a CSS con Dart Sass
 - CSS3 (Grid, Flexbox, media queries mobile-first)
 - Bootstrap 5.3 (navbar, carousel, accordion y modal, vía CDN)
+- Animaciones nativas (`@keyframes`, `transition`) y AOS 2.3.4 (vía CDN)
+- SCSS avanzado: mixin `entrada` con parámetros y `@extend %boton-base`
 
 ## Estructura
 
