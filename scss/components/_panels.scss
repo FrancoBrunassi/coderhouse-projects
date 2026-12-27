@@ -3,7 +3,7 @@
 @use "../utilities/variables" as v;
 @use "../utilities/mixins" as m;
 
-// Panel violeta 
+// Panel violeta con efecto hover
 @mixin panel {
   @include m.surface;
   @include m.flex(column, $g: v.$gap-sm);

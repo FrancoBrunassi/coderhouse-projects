@@ -1,4 +1,4 @@
-// MAIN - contenedor principal (.home) y sus secciones
+// MAIN - contenedor principal 
 
 @use "../utilities/variables" as v;
 @use "../utilities/mixins" as m;
@@ -27,5 +27,13 @@
   @include m.tablet {
     padding: 2rem;
     gap: v.$gap-xl;
+  }
+}
+
+.home {
+  overflow-wrap: anywhere;
+
+  > * {
+    min-width: 0;
   }
 }

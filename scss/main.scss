@@ -1,4 +1,4 @@
-// Main 
+// MAIN 
 
 // 1. Utilities (no generan CSS: variables y mixins)
 @use "utilities/variables";
@@ -24,3 +24,4 @@
 @use "components/modal";
 @use "components/forms";
 @use "components/panels";
+@use "components/animations";
