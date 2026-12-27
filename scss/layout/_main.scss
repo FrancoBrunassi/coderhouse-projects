@@ -29,3 +29,11 @@
     gap: v.$gap-xl;
   }
 }
+
+.home {
+  overflow-wrap: anywhere;
+
+  > * {
+    min-width: 0;
+  }
+}

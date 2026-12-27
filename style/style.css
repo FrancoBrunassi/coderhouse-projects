@@ -103,6 +103,13 @@ button:focus-visible {
   }
 }
 
+.home {
+  overflow-wrap: anywhere;
+}
+.home > * {
+  min-width: 0;
+}
+
 .home.layout-index {
   display: grid;
   grid-template-columns: 1fr;
@@ -123,6 +130,12 @@ button:focus-visible {
   display: grid;
   grid-template-columns: 1fr;
   grid-template-areas: "intro" "tray" "herr" "define" "proceso";
+}
+@media (min-width: 768px) {
+  .home.layout-nosotros {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas: "intro   intro" "tray    tray" "herr    define" "proceso proceso";
+  }
 }
 @media (min-width: 1024px) {
   .home.layout-nosotros {
@@ -447,8 +460,7 @@ footer a:active .rrss {
   border-radius: 12px;
 }
 
-.btn {
-  display: inline-block;
+.btn-contacto, .btn {
   align-self: flex-start;
   background-color: #A78BFA;
   color: #0F172A;
@@ -458,6 +470,10 @@ footer a:active .rrss {
   border-radius: 8px;
   cursor: pointer;
   transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn {
+  display: inline-block;
 }
 .btn:hover, .btn:focus-visible {
   background-color: #9ea4ac;
@@ -488,17 +504,8 @@ footer a:active .rrss {
 }
 
 .btn-contacto {
-  align-self: flex-start;
   border: 0;
-  cursor: pointer;
-  background-color: #A78BFA;
-  color: #0F172A;
-  font-family: "Roboto Condensed", sans-serif;
   font-size: 1rem;
-  font-weight: 600;
-  padding: 0.75rem 1.5rem;
-  border-radius: 8px;
-  transition: color 0.3s ease, background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
 }
 .btn-contacto:hover {
   background-color: #C4B5FD;
@@ -840,5 +847,28 @@ footer a:active .rrss {
 @media (min-width: 1024px) {
   .sec-beneficios {
     align-self: start;
+  }
+}
+
+@keyframes entrada {
+  from {
+    opacity: 0;
+    transform: translateY(var(--distancia));
+  }
+}
+.home > section:first-child > h1 {
+  --distancia: 1rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home > section:first-child > h1 {
+    animation: entrada 0.8s ease-out 0s both;
+  }
+}
+.home > section:first-child > p {
+  --distancia: 1rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .home > section:first-child > p {
+    animation: entrada 0.8s ease-out 0.15s both;
   }
 }

@@ -1,0 +1,13 @@
+@use "../utilities/mixins" as m;
+
+@keyframes entrada {
+  from {
+    opacity: 0;
+    transform: translateY(var(--distancia));
+  }
+}
+
+.home > section:first-child {
+  > h1 { @include m.entrada; }
+  > p { @include m.entrada($demora: 0.15s); }
+}

@@ -40,6 +40,15 @@
       "define"
       "proceso";
 
+    @include m.tablet {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-areas:
+        "intro   intro"
+        "tray    tray"
+        "herr    define"
+        "proceso proceso";
+    }
+
     @include m.desktop {
       grid-template-columns: repeat(3, 1fr);
       grid-template-areas:
@@ -145,7 +154,9 @@
 .grid-text h3 {
   padding-left: 0.75rem;
   border-left: 4px solid v.$accent;
-Asignacion de areas
+}
+
+// Asignacion de areas
 @each $area in hero, quienes, servicios, galeria, destacados {
   .sec-#{$area} {
     grid-area: $area;
@@ -177,5 +188,4 @@ Asignacion de areas
   .h-producto#{$i} { grid-area: sub#{$i}; }
   .img-prod#{$i} { grid-area: img#{$i}; }
   .p-prod#{$i} { grid-area: p#{$i}; }
-}
 }

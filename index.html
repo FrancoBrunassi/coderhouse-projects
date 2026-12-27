@@ -6,6 +6,7 @@
     <title>Ventalamp | Lamparas y decoracion impresas en 3D</title>
     <link rel="icon" href="./assets/logos/iconopage.png" type="image/png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="./style/style.css">
 </head>
 <body>
@@ -36,7 +37,7 @@
             <a class="btn" href="./pages/contacto.html">Solicitar cotizacion</a>
         </section>
 
-        <section class="sec-quienes">
+        <section class="sec-quienes" data-aos="fade-up">
             <h2>Diseño propio, fabricacion a pedido</h2>
             <article>
                 <h3>¿Quienes somos?</h3>
@@ -44,7 +45,7 @@
             </article>
         </section>
 
-        <section class="sec-servicios">
+        <section class="sec-servicios" data-aos="fade-up">
             <h2>Nuestros servicios</h2>
             <ul>
                 <li>Lamparas de mesa, de pie y colgantes impresas en 3D</li>
@@ -54,7 +55,7 @@
             </ul>
         </section>
 
-        <section class="sec-galeria">
+        <section class="sec-galeria" data-aos="fade-up">
             <h2>Galeria</h2>
             <div id="carruselGaleria" class="carousel slide" data-bs-ride="carousel" aria-label="Galeria de productos Ventalamp">
                 <div class="carousel-indicators">
@@ -120,7 +121,7 @@
             </div>
         </section>
 
-        <section class="sec-destacados">
+        <section class="sec-destacados" data-aos="fade-up">
             <h2>Destacados del mes</h2>
             <div class="cards">
                 <article class="card">
@@ -170,5 +171,10 @@
         </ul>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 700, once: true, disable: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches });
+        window.addEventListener('load', AOS.refresh);
+    </script>
 </body>
 </html>

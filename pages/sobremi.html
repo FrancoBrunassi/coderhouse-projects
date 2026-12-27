@@ -6,6 +6,7 @@
     <title>Ventalamp - Nosotros</title>
     <link rel="icon" href="../assets/logos/iconopage.png" type="image/png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="../style/style.css">
 </head>
 <body>
@@ -35,7 +36,7 @@
             <p>Somos un equipo de diseño y fabricacion digital dedicado a crear lamparas y accesorios decorativos de calidad, pensados para durar y darle identidad a cada espacio.</p>
         </section>
 
-        <section class="sec-tray">
+        <section class="sec-tray" data-aos="fade-up">
             <h2>Nuestra trayectoria</h2>
             <article>
                 <h3>Mas de 5 años de experiencia</h3>
@@ -43,7 +44,7 @@
             </article>
         </section>
 
-        <section class="sec-herr">
+        <section class="sec-herr" data-aos="fade-up">
             <h2>Herramientas principales</h2>
             <ul>
                 <li>Adobe Creative Suite</li>
@@ -53,7 +54,7 @@
             </ul>
         </section>
 
-        <section class="sec-define">
+        <section class="sec-define" data-aos="fade-up">
             <h2>Lo que nos define</h2>
             <ul>
                 <li>Diseño propio y piezas exclusivas</li>
@@ -62,7 +63,7 @@
             </ul>
         </section>
 
-        <section class="sec-proceso grid-text">
+        <section class="sec-proceso grid-text" data-aos="fade-up">
             <h2 class="h-destacadas">Nuestro proceso</h2>
 
             <h3 class="h-producto1">Nuestro taller</h3>
@@ -93,5 +94,10 @@
         </ul>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 700, once: true, disable: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches });
+        window.addEventListener('load', AOS.refresh);
+    </script>
 </body>
 </html>

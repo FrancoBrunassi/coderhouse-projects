@@ -3,6 +3,10 @@
 @use "sass:string";
 @use "variables" as v;
 
+@function svg-color($color) {
+  @return "%23" + string.slice(#{ie-hex-str($color)}, 4);
+}
+
 // Contenedor flex configurable 
 @mixin flex($fd: null, $ai: null, $jc: null, $g: null) {
   display: flex;
@@ -43,4 +47,10 @@
   box-shadow: none;
 }
 
+@mixin entrada($duracion: 0.8s, $distancia: 1rem, $demora: 0s) {
+  --distancia: #{$distancia};
 
+  @media (prefers-reduced-motion: no-preference) {
+    animation: entrada $duracion ease-out $demora both;
+  }
+}
