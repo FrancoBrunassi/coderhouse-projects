@@ -1,10 +1,10 @@
-// GRIDS - maquetacion de cada pagina 
+// GRIDS - maquetacion de cada pagina (mobile-first con grid-template-areas)
 
 @use "../utilities/variables" as v;
 @use "../utilities/mixins" as m;
 
 .home {
-  // ----- Inicio -----
+  // Inicio
   &.layout-index {
     display: grid;
     grid-template-columns: 1fr;
@@ -29,7 +29,7 @@
     }
   }
 
-  // ----- Nosotros -----
+  // Nosotros
   &.layout-nosotros {
     display: grid;
     grid-template-columns: 1fr;
@@ -40,6 +40,15 @@
       "define"
       "proceso";
 
+    @include m.tablet {
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-areas:
+        "intro   intro"
+        "tray    tray"
+        "herr    define"
+        "proceso proceso";
+    }
+
     @include m.desktop {
       grid-template-columns: repeat(3, 1fr);
       grid-template-areas:
@@ -49,7 +58,7 @@
     }
   }
 
-  // ----- Contacto -----
+  // Contacto
   &.layout-contacto {
     display: grid;
     grid-template-columns: 1fr;
@@ -67,7 +76,7 @@
     }
   }
 
-  // ----- Preguntas frecuentes -----
+  // Preguntas frecuentes 
   &.layout-faq {
     display: grid;
     grid-template-columns: 1fr;
@@ -86,7 +95,7 @@
     }
   }
 
-  // ----- Seccion de imagenes + texto (Nosotros y Proyecto) -----
+  // Seccion de imagenes + texto 
   .grid-text {
     display: grid;
     grid-template-columns: 1fr;
@@ -147,7 +156,7 @@
   border-left: 4px solid v.$accent;
 }
 
-// ----- Asignacion de areas -----
+// Asignacion de areas
 @each $area in hero, quienes, servicios, galeria, destacados {
   .sec-#{$area} {
     grid-area: $area;
